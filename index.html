@@ -1,0 +1,831 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Guia turístico completo de Paulo Afonso, Bahia. Conheça as atrações, onde comer, onde descansar, roteiros, história verificada, referências e recursos de acessibilidade.">
+  <title>Descubra Paulo Afonso • Guia Turístico Oficial</title>
+  <link rel="stylesheet" href="index.css?v=3">
+  <script src="script.js?v=3" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
+
+  <header class="site-header">
+    <a class="brand" href="#inicio">Descubra <span>Paulo Afonso</span></a>
+    <div class="header-controls">
+      <button id="header-a11y-btn" class="header-a11y-btn" type="button" aria-label="Abrir central de acessibilidade" aria-controls="a11y-panel" aria-expanded="false">
+        <span aria-hidden="true">♿</span> <span class="btn-label-desktop">Acessibilidade</span>
+      </button>
+      <button class="menu-toggle" type="button" aria-label="Abrir menu de navegação" aria-expanded="false" aria-controls="site-nav">☰</button>
+    </div>
+
+    <nav id="site-nav" class="site-nav" aria-label="Navegação principal">
+      <a class="nav-link active" href="#inicio" aria-current="page">Início</a>
+      <a class="nav-link" href="#atracoes">Atrações</a>
+      <a class="nav-link" href="#roteiros">Roteiros</a>
+      <a class="nav-link" href="#sobre">Sobre</a>
+      <a class="nav-link" href="#referencias">Referências</a>
+    </nav>
+  </header>
+
+  <main id="conteudo-principal" tabindex="-1">
+    <!-- Hero Principal -->
+    <section id="inicio" class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">Bahia • Sertão • Rio São Francisco</p>
+        <h1>Descubra as belezas de Paulo Afonso</h1>
+        <p>Planeje sua visita entre as paisagens monumentais do Velho Chico, a grandiosidade da engenharia hidrelétrica, a história do Cangaço e a calorosa hospitalidade sertaneja.</p>
+        <div class="hero-actions">
+          <a class="button" href="#atracoes">Explorar atrações</a>
+          <a class="button button-outline" href="#roteiros">Ver roteiros</a>
+          <a class="button button-outline" href="#sobre">Conhecer a história</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Barra de Destaques Rápidos -->
+    <section class="highlights-bar" aria-label="Destaques de Paulo Afonso">
+      <div class="highlights-container">
+        <div class="highlight-item">
+          <span class="highlight-icon" aria-hidden="true">🌊</span>
+          <div>
+            <strong>Cânions do São Francisco</strong>
+            <p>Um dos maiores cânions navegáveis do mundo</p>
+          </div>
+        </div>
+        <div class="highlight-item">
+          <span class="highlight-icon" aria-hidden="true">⚡</span>
+          <div>
+            <strong>Capital da Energia</strong>
+            <p>Complexo Hidrelétrico pioneiro da Chesf</p>
+          </div>
+        </div>
+        <div class="highlight-item">
+          <span class="highlight-icon" aria-hidden="true">🏝️</span>
+          <div>
+            <strong>Cidade-Ilha</strong>
+            <p>Centro urbano cercado pelas águas do rio</p>
+          </div>
+        </div>
+        <div class="highlight-item">
+          <span class="highlight-icon" aria-hidden="true">🌵</span>
+          <div>
+            <strong>Cultura &amp; Cangaço</strong>
+            <p>Terra natal de Maria Bonita</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================
+         ABA / SEÇÃO: ATRAÇÕES
+         ======================================================== -->
+    <section id="atracoes" class="section">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">O que visitar</p>
+          <h2>Atrações Turísticas de Paulo Afonso</h2>
+          <p class="section-desc">Contemple a força das águas, obras históricas da engenharia nacional e sítios culturais inesquecíveis. Filtre por categoria para explorar cada tipo de atração:</p>
+        </div>
+      </div>
+
+      <!-- Barra de Filtros por Categoria (Atrações) -->
+      <div id="atracoes-filter-bar" class="filter-bar" role="group" aria-label="Filtro de categorias de atrações turísticas">
+        <button class="filter-btn attraction-filter-btn active" type="button" data-attraction-filter="all" aria-pressed="true">🌟 Todas</button>
+        <button class="filter-btn attraction-filter-btn" type="button" data-attraction-filter="natureza" aria-pressed="false">🌊 Natureza &amp; Ecoturismo</button>
+        <button class="filter-btn attraction-filter-btn" type="button" data-attraction-filter="engenharia" aria-pressed="false">⚡ Engenharia &amp; Patrimônio</button>
+        <button class="filter-btn attraction-filter-btn" type="button" data-attraction-filter="cultura" aria-pressed="false">🎭 Cultura &amp; Lazer</button>
+      </div>
+      <p id="atracoes-status" class="filter-status" aria-live="polite">Exibindo todas as 8 atrações turísticas.</p>
+
+      <div class="card-grid">
+        <!-- Atração 1: Cânions -->
+        <article class="card attraction-item" data-category="natureza">
+          <button class="gallery-item" type="button" aria-label="Ampliar foto dos Cânions do São Francisco">
+            <img src="https://vault.pulsarimagens.com.br/file/thumb/07DIB129.jpg" alt="Catamarã navegando entre paredões rochosos e águas verdes do Cânion do São Francisco" loading="lazy">
+            <span class="zoom-badge" aria-hidden="true">🔍 Ampliar</span>
+          </button>
+          <div class="card-body">
+            <span class="card-tag tag-natureza">Natureza &amp; Ecoturismo</span>
+            <h3>Cânions do São Francisco</h3>
+            <p>Imponentes paredões de granito que variam entre 30 e mais de 100 metros de altura, esculpidos pelas águas verde-esmeralda do Velho Chico. Em Paulo Afonso, agências locais organizam passeios de catamarã a partir do Píer do Povoado Rio do Sal.</p>
+            <div class="card-footer">
+              <span class="card-info">⛵ Passeios de Catamarã</span>
+              <a class="map-link" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/search/?api=1&query=Canions+do+Sao+Francisco+Paulo+Afonso+BA">Ver no Maps ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Atração 2: Complexo Hidrelétrico -->
+        <article class="card attraction-item" data-category="engenharia">
+          <button class="gallery-item" type="button" aria-label="Ampliar foto do Complexo Hidrelétrico de Paulo Afonso">
+            <img src="https://axia.com.br/documents/d/guest/uhe_paulo_afonso_iii_card" alt="Águas caudalosas e barragem do Complexo Hidrelétrico de Paulo Afonso" loading="lazy">
+            <span class="zoom-badge" aria-hidden="true">🔍 Ampliar</span>
+          </button>
+          <div class="card-body">
+            <span class="card-tag tag-engenharia">Engenharia &amp; História</span>
+            <h3>Complexo Hidrelétrico da Chesf</h3>
+            <p>Um dos maiores polos hidrelétricos do Brasil (usinas PA-I, II, III, IV e Apolônio Sales, somando mais de 4.200 MW). Destaque para as usinas subterrâneas escavadas em rocha maciça entre 60 e 82 metros de profundidade.</p>
+            <div class="card-footer">
+              <span class="card-info">⚡ Visita monitorada</span>
+              <a class="map-link" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/search/?api=1&query=Complexo+Hidreletrico+Paulo+Afonso+BA">Ver no Maps ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Atração 3: Cachoeira de Paulo Afonso -->
+        <article class="card attraction-item" data-category="natureza">
+          <button class="gallery-item" type="button" aria-label="Ampliar foto da Cachoeira de Paulo Afonso">
+            <img src="https://media-cdn.tripadvisor.com/media/photo-o/0c/b0/15/03/cachoeira-linda-de-paulo.jpg" alt="Queda d'água monumental representando a Cachoeira de Paulo Afonso" loading="lazy">
+            <span class="zoom-badge" aria-hidden="true">🔍 Ampliar</span>
+          </button>
+          <div class="card-body">
+            <span class="card-tag tag-natureza">Monumento Natural</span>
+            <h3>Cachoeira de Paulo Afonso &amp; Ilha do Urubu</h3>
+            <p>Com desnível natural de aproximadamente 80 a 84 metros, a queda encantou o Imperador Dom Pedro II em outubro de 1859 e inspirou o poema <em>"A Cachoeira de Paulo Afonso"</em>, de Castro Alves. Observável em roteiros guiados pelos mirantes da Ilha do Urubu.</p>
+            <div class="card-footer">
+              <span class="card-info">👀 Mirantes da Ilha do Urubu</span>
+              <a class="map-link" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/search/?api=1&query=Cachoeira+de+Paulo+Afonso+BA">Ver no Maps ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Atração 4: Parque Belvedere -->
+        <article class="card attraction-item" data-category="cultura">
+          <button class="gallery-item" type="button" aria-label="Ampliar foto do Parque Belvedere">
+            <img src="https://media-cdn.tripadvisor.com/media/photo-o/0c/cb/be/f9/belvedere-em-paulo-afonso.jpg" alt="Parque arborizado e calmo junto a lago, ilustrando o Parque Belvedere" loading="lazy">
+            <span class="zoom-badge" aria-hidden="true">🔍 Ampliar</span>
+          </button>
+          <div class="card-body">
+            <span class="card-tag tag-lazer">Lazer &amp; Vista Panorâmica</span>
+            <h3>Parque Balneário Belvedere</h3>
+            <p>Área verde localizada às margens da barragem Delmiro Gouveia, com lago, trilhas para caminhada, áreas de convivência e mirante panorâmico voltado para a represa, o vertedouro e o monumento histórico O Touro e a Sucuri.</p>
+            <div class="card-footer">
+              <span class="card-info">🌿 Entrada gratuita</span>
+              <a class="map-link" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/search/?api=1&query=Parque+Belvedere+Paulo+Afonso+BA">Ver no Maps ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Atração 5: Ponte Metálica Dom Pedro II -->
+        <article class="card attraction-item" data-category="engenharia">
+          <button class="gallery-item" type="button" aria-label="Ampliar foto da Ponte Metálica Dom Pedro II">
+            <img src="https://images.pexels.com/photos/13331030/pexels-photo-13331030.jpeg?auto=compress&w=1260&h=750&dpr=1" alt="Ponte metálica em arco sobre desfiladeiro e rio" loading="lazy">
+            <span class="zoom-badge" aria-hidden="true">🔍 Ampliar</span>
+          </button>
+          <div class="card-body">
+            <span class="card-tag tag-engenharia">Engenharia &amp; Aventura</span>
+            <h3>Ponte Metálica Dom Pedro II</h3>
+            <p>Com 240 metros de vão livre e cerca de 84 metros de altura sobre o cânion, liga Paulo Afonso (BA) a Delmiro Gouveia (AL). Teve montagem concluída em 1958, inauguração oficial em 21 de abril de 1960 e tornou-se famosa pela prática de bungee jumping.</p>
+            <div class="card-footer">
+              <span class="card-info">🪂 84 m de altura</span>
+              <a class="map-link" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/search/?api=1&query=Ponte+Metalica+Dom+Pedro+II+Paulo+Afonso+BA">Ver no Maps ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Atração 6: Museu Casa de Maria Bonita -->
+        <article class="card attraction-item" data-category="cultura">
+          <button class="gallery-item" type="button" aria-label="Ampliar foto da Casa de Maria Bonita">
+            <img src="https://vault-us-east-1.pulsarimagens.com.br/file/thumb/01FH170.jpg" alt="Paisagem sertaneja típica da Caatinga no entorno da Malhada da Caiçara" loading="lazy">
+            <span class="zoom-badge" aria-hidden="true">🔍 Ampliar</span>
+          </button>
+          <div class="card-body">
+            <span class="card-tag tag-historia">Cultura &amp; Cangaço</span>
+            <h3>Museu Casa de Maria Bonita</h3>
+            <p>Situada no Povoado Malhada da Caiçara, a cerca de 38 km do centro. Casa de taipa preservada onde nasceu Maria Gomes de Oliveira (tradicionalmente citada em 8 de março de 1911), a Rainha do Cangaço, reunindo fotos e objetos de época.</p>
+            <div class="card-footer">
+              <span class="card-info">👒 Rota do Cangaço</span>
+              <a class="map-link" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/search/?api=1&query=Museu+Casa+de+Maria+Bonita+Paulo+Afonso+BA">Ver no Maps ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Atração 7: Serra do Umbuzeiro -->
+        <article class="card attraction-item" data-category="natureza">
+          <button class="gallery-item" type="button" aria-label="Ampliar foto da Serra do Umbuzeiro">
+            <img src="https://i0.wp.com/guialugaresturisticos.com/wp-content/uploads/2018/05/paulo-afonso_serra-do-umbuzeiro3534108367_a3c78078ec_b.jpg?w=428&h=321&ssl=1" alt="Formação serrana e rochas para trilhas na Serra do Umbuzeiro" loading="lazy">
+            <span class="zoom-badge" aria-hidden="true">🔍 Ampliar</span>
+          </button>
+          <div class="card-body">
+            <span class="card-tag tag-natureza">Trilhas &amp; Arqueologia</span>
+            <h3>Serra do Umbuzeiro</h3>
+            <p>Localizada no Povoado Riacho, é o ponto culminante de Paulo Afonso (entre 507 e 536 metros de altitude). Oferece trilhas ecológicas pela Caatinga, vista panorâmica de 360° e abrigos rochosos com pinturas rupestres pré-históricas.</p>
+            <div class="card-footer">
+              <span class="card-info">🎨 Pinturas Rupestres</span>
+              <a class="map-link" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/search/?api=1&query=Serra+do+Umbuzeiro+Paulo+Afonso+BA">Ver no Maps ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Atração 8: Igreja de São Francisco de Assis -->
+        <article class="card attraction-item" data-category="engenharia">
+          <button class="gallery-item" type="button" aria-label="Ampliar foto da Igreja de Pedra">
+            <img src="https://www.viagensecaminhos.com/wp-content/uploads/2014/05/igreja-de-sao-francisco-de-assis-paulo-afonso-1.jpg" alt="Fachada rústica de igreja em pedra lembrando a Igreja de São Francisco de Assis" loading="lazy">
+            <span class="zoom-badge" aria-hidden="true">🔍 Ampliar</span>
+          </button>
+          <div class="card-body">
+            <span class="card-tag tag-engenharia">Patrimônio Histórico</span>
+            <h3>Igreja de São Francisco de Assis</h3>
+            <p>Conhecida como a "Igreja de Pedra", teve construção iniciada pela Chesf em 1949 e foi inaugurada em 17 de fevereiro de 1950. Erguida com pedras extraídas das escavações das usinas, é o primeiro templo religioso local e patrimônio tombado desde 2015.</p>
+            <div class="card-footer">
+              <span class="card-info">⛪ Patrimônio tombado</span>
+              <a class="map-link" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/search/?api=1&query=Igreja+de+Sao+Francisco+de+Assis+Paulo+Afonso+BA">Ver no Maps ↗</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ========================================================
+         ABA / SEÇÃO: ROTEIROS (COMER, DESCANSAR, PONTOS TURÍSTICOS)
+         ======================================================== -->
+    <section id="roteiros" class="section section-alt">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Planeje sua estadia</p>
+          <h2>Roteiros &amp; Guia de Experiências</h2>
+          <p class="section-desc">Selecione uma categoria para descobrir onde saborear o melhor da culinária ribeirinha e sertaneja, onde descansar com conforto, passeios imperdíveis ou roteiros prontos.</p>
+        </div>
+      </div>
+
+      <!-- Barra de Filtros Interativa -->
+      <div class="filter-bar" role="group" aria-label="Filtro de categorias de roteiro">
+        <button class="filter-btn itinerary-filter-btn active" type="button" data-filter="all" aria-pressed="true">🌟 Todos</button>
+        <button class="filter-btn itinerary-filter-btn" type="button" data-filter="comer" aria-pressed="false">🍽️ Onde Comer</button>
+        <button class="filter-btn itinerary-filter-btn" type="button" data-filter="descansar" aria-pressed="false">🛏️ Onde Descansar</button>
+        <button class="filter-btn itinerary-filter-btn" type="button" data-filter="turismo" aria-pressed="false">📍 Pontos Turísticos</button>
+        <button class="filter-btn itinerary-filter-btn" type="button" data-filter="prontos" aria-pressed="false">🗺️ Roteiros Prontos</button>
+      </div>
+      <p id="roteiros-status" class="filter-status" aria-live="polite">Exibindo todas as categorias de roteiros e experiências.</p>
+
+      <!-- Grid de Itens Filtráveis -->
+      <div class="itinerary-grid">
+        <!-- ITEM: ONDE COMER 1 -->
+        <article class="card itinerary-item" data-category="comer">
+          <button class="gallery-item" type="button" aria-label="Ampliar foto de peixe grelhado regional">
+            <img src="https://media-cdn.tripadvisor.com/media/photo-o/0b/ab/40/d7/rancho-da-carioca.jpg" alt="Prato com peixe fresco grelhado e acompanhamentos regionais" loading="lazy">
+            <span class="zoom-badge" aria-hidden="true">🔍 Ampliar</span>
+          </button>
+          <div class="card-body">
+            <span class="card-tag tag-comer">🍽️ Onde Comer</span>
+            <h3>Peixes do Velho Chico &amp; Culinária Regional</h3>
+            <p>A gastronomia de Paulo Afonso destaca peixes de água doce como a <strong>tilápia</strong> e o <strong>surubim</strong> (em moquecas ou na brasa), além de pirão e carnes regionais servidos na região da Prainha e nos bairros tradicionais.</p>
+            <div class="location-details">
+              <p><strong>Destaques:</strong> Rancho da Carioca e Quiosque do Gaúcho (Balneário Prainha), Pizzaria e Restaurante Sparttacus (Perpétuo Socorro) e Colher de Pau (Jardim Bahia).</p>
+              <p><strong>Especialidade:</strong> Moqueca de surubim ao molho de camarão e tilápia frita ou grelhada.</p>
+            </div>
+            <a class="map-link" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/search/?api=1&query=Restaurantes+Prainha+Paulo+Afonso+BA">Ver restaurantes no Maps ↗</a>
+          </div>
+        </article>
+
+        <!-- ITEM: ONDE COMER 2 -->
+        <article class="card itinerary-item" data-category="comer">
+          <button class="gallery-item" type="button" aria-label="Ampliar foto da vida noturna e gastronomia central">
+            <img src="https://san-marino-hotel-paulo-afonso.ibooked.com.br/data/Photos/OriginalPhoto/11957/1195745/1195745908/San-Marino-Hotel-Paulo-Afonso-Macro-Details.JPEG" alt="Ambiente iluminado de restaurante e bar para jantar no centro" loading="lazy">
+            <span class="zoom-badge" aria-hidden="true">🔍 Ampliar</span>
+          </button>
+          <div class="card-body">
+            <span class="card-tag tag-comer">🍽️ Onde Comer &amp; Vida Noturna</span>
+            <h3>Eixo Gastronômico Getúlio Vargas &amp; Apolônio Sales</h3>
+            <p>O principal polo comercial e noturno da cidade-ilha reúne o tradicional Calçadão da Av. Getúlio Vargas e a Av. Apolônio Sales, com restaurantes à la carte, pizzarias, choperias e bares ao ar livre.</p>
+            <div class="location-details">
+              <p><strong>Destaques:</strong> Restaurante San Marino (Calçadão), Restaurante Visual (Av. Getúlio Vargas) e Restaurante Frenesi (Av. Apolônio Sales).</p>
+              <p><strong>Sabores locais:</strong> Filé de tilápia, carne de sol com macaxeira e linguiça de bode.</p>
+            </div>
+            <a class="map-link" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/search/?api=1&query=Avenida+Getulio+Vargas+Paulo+Afonso+BA+restaurantes">Ver locais no Maps ↗</a>
+          </div>
+        </article>
+
+        <!-- ITEM: ONDE COMER 3 -->
+        <article class="card itinerary-item" data-category="comer">
+          <button class="gallery-item" type="button" aria-label="Ampliar foto de café sertanejo e mercado">
+            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80" alt="Café coado acompanhado de quitutes regionais" loading="lazy">
+            <span class="zoom-badge" aria-hidden="true">🔍 Ampliar</span>
+          </button>
+          <div class="card-body">
+            <span class="card-tag tag-comer">🍽️ Onde Comer • Café &amp; Tradição</span>
+            <h3>Cafés Sertanejos &amp; Mercado Público</h3>
+            <p>Para vivenciar os sabores do dia a dia sertanejo: cuscuz de milho quentinho, tapiocas recheadas na hora, beijus, bolos de milho e macaxeira, além de doces regionais de umbu e goiaba.</p>
+            <div class="location-details">
+              <p><strong>Local:</strong> Mercado Público Municipal Alonso Maciel Ferreira, feira livre e cafeterias do Centro.</p>
+              <p><strong>Cultura:</strong> Feiras de artesanato e programação cultural nos Centros de Cultura Lindinalva Cabral e Raso da Catarina.</p>
+            </div>
+            <a class="map-link" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/search/?api=1&query=Mercado+Publico+Paulo+Afonso+BA">Ver Mercado no Maps ↗</a>
+          </div>
+        </article>
+
+        <!-- ITEM: ONDE DESCANSAR 1 -->
+        <article class="card itinerary-item" data-category="descansar">
+          <button class="gallery-item" type="button" aria-label="Ampliar foto de pousada em contato com a natureza">
+            <img src="https://media-cdn.tripadvisor.com/media/photo-o/11/5c/df/92/estalagem-aguas-do-chico.jpg" alt="Piscina e área arborizada de descanso próximo ao rio" loading="lazy">
+            <span class="zoom-badge" aria-hidden="true">🔍 Ampliar</span>
+          </button>
+          <div class="card-body">
+            <span class="card-tag tag-descansar">🛏️ Onde Descansar</span>
+            <h3>Estalagem Águas do Chico &amp; Refúgios Ribeirinhos</h3>
+            <p>Localizada no município vizinho de Glória (BA), a cerca de 12 km de Paulo Afonso e próxima às margens do Rio São Francisco, oferece clima de campo e ecoturismo com piscina, redário, área verde e culinária nordestina.</p>
+            <div class="location-details">
+              <p><strong>Perfil:</strong> Famílias, casais e viajantes em busca de sossego em meio à Caatinga (espaço <em>pet-friendly</em>).</p>
+              <p><strong>Diferencial:</strong> Contato direto com a natureza a poucos minutos de carro do centro de Paulo Afonso.</p>
+            </div>
+            <a class="map-link" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/search/?api=1&query=Estalagem+Aguas+do+Chico+Gloria+BA">Ver hospedagem no Maps ↗</a>
+          </div>
+        </article>
+
+        <!-- ITEM: ONDE DESCANSAR 2 -->
+        <article class="card itinerary-item" data-category="descansar">
+          <button class="gallery-item" type="button" aria-label="Ampliar foto de hotel urbano no centro">
+            <img src="https://images3.motor-reserva.com.br/curl/motor_reserva/images/configuracao_estabelecimento/cliente_2032/202107231627049765ohotell.jpg" alt="Área externa confortável de hotel urbano com piscina" loading="lazy">
+            <span class="zoom-badge" aria-hidden="true">🔍 Ampliar</span>
+          </button>
+          <div class="card-body">
+            <span class="card-tag tag-descansar">🛏️ Onde Descansar</span>
+            <h3>Hotel Belvedere, San Marino &amp; Hotéis da Ilha</h3>
+            <p>Opções tradicionais e bem localizadas no centro da cidade-ilha, próximas ao comércio, restaurantes, Praça das Mangueiras e pontos de encontro de agências turísticas. Contam com quartos climatizados, Wi-Fi e café da manhã regional.</p>
+            <div class="location-details">
+              <p><strong>Destaques:</strong> Hotel Belvedere (Av. Apolônio Sales), San Marino Hotel (Av. Getúlio Vargas) e Ilha Bela Hotel (Rua do Ouvidor).</p>
+              <p><strong>Vantagem:</strong> Fácil deslocamento a pé para restaurantes e serviços do Centro.</p>
+            </div>
+            <a class="map-link" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/search/?api=1&query=Hotel+Belvedere+Paulo+Afonso+BA">Pesquisar hotéis no Maps ↗</a>
+          </div>
+        </article>
+
+        <!-- ITEM: ONDE DESCANSAR 3 -->
+        <article class="card itinerary-item" data-category="descansar">
+          <button class="gallery-item" type="button" aria-label="Ampliar foto do balneário e prainha">
+            <img src="https://ak-d.tripcdn.com/images/0HJ0m12000gwvcu2pE9B7_C_670_376_Q70.webp?proc=source/trip" alt="Margem de areia e águas tranquilas para banho no balneário" loading="lazy">
+            <span class="zoom-badge" aria-hidden="true">🔍 Ampliar</span>
+          </button>
+          <div class="card-body">
+            <span class="card-tag tag-descansar">🛏️ Descanso &amp; Lazer Diurno</span>
+            <h3>Balneário Prainha de Paulo Afonso</h3>
+            <p>Historicamente conhecido como <em>Balneário Encantos Mil</em> e situado às margens do lago da usina PA-4, é o ponto preferido para banhos de água doce, esportes náuticos e descanso à sombra dos quiosques ribeirinhos.</p>
+            <div class="location-details">
+              <p><strong>Infraestrutura:</strong> Quiosques, restaurantes à beira-rio (como Rancho da Carioca e Quiosque do Gaúcho) e áreas de convivência.</p>
+              <p><strong>Dica:</strong> Excelente opção para tardes relaxantes em família.</p>
+            </div>
+            <a class="map-link" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/search/?api=1&query=Prainha+de+Paulo+Afonso+BA">Ver Prainha no Maps ↗</a>
+          </div>
+        </article>
+
+        <!-- ITEM: PONTOS TURÍSTICOS 1 -->
+        <article class="card itinerary-item" data-category="turismo">
+          <button class="gallery-item" type="button" aria-label="Ampliar foto de navegação pelos cânions">
+            <img src="https://media-cdn.tripadvisor.com/media/photo-o/07/ab/54/88/raso-da-catarina.jpg" alt="Embarcação navegando por águas cristalinas entre formações rochosas" loading="lazy">
+            <span class="zoom-badge" aria-hidden="true">🔍 Ampliar</span>
+          </button>
+          <div class="card-body">
+            <span class="card-tag tag-turismo">📍 Ponto Turístico Imperdível</span>
+            <h3>Navegação pelos Cânions &amp; Píer do Rio do Sal</h3>
+            <p>Em Paulo Afonso, as agências de receptivo costumam reunir os grupos na Av. Apolônio Sales rumo ao píer do <strong>Povoado Rio do Sal</strong> (a ~20–25 km do centro), navegando pelos cânions locais até áreas como o Parque Ecológico Vale do Sal. Já os passeios da Gruta do Talhado (Xingó) partem de Canindé de São Francisco (SE) ou Olho d'Água do Casado (AL).</p>
+            <div class="location-details">
+              <p><strong>Planejamento:</strong> Reserve com antecedência junto a agências e guias credenciados.</p>
+              <p><strong>Inclui:</strong> Navegação pelos paredões e parada para banho no Velho Chico.</p>
+            </div>
+            <a class="map-link" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/search/?api=1&query=Povoado+Rio+do+Sal+Paulo+Afonso+BA">Ver região do píer no Maps ↗</a>
+          </div>
+        </article>
+
+        <!-- ITEM: PONTOS TURÍSTICOS 2 -->
+        <article class="card itinerary-item" data-category="turismo">
+          <button class="gallery-item" type="button" aria-label="Ampliar foto dos mirantes e vertedouros da hidrelétrica">
+            <img src="https://thesummerhunter.com/midia/assets/7e9c5f9d-9d39-5fee-bdc9-978005568526" alt="Águas caudalosas nos mirantes e barragens do complexo hidrelétrico" loading="lazy">
+            <span class="zoom-badge" aria-hidden="true">🔍 Ampliar</span>
+          </button>
+          <div class="card-body">
+            <span class="card-tag tag-turismo">📍 Ponto Turístico &amp; Engenharia</span>
+            <h3>Circuito dos Mirantes &amp; Ilha do Urubu</h3>
+            <p>Cruze as pontes internas rumo à Ilha do Urubu e aos mirantes do Complexo Hidrelétrico (como os mirantes do Cogumelo e do Aquário), com vista para os cânions, a placa da visita de Dom Pedro II e a histórica Usina Angiquinho (1913).</p>
+            <div class="location-details">
+              <p><strong>Destaque:</strong> Quando há abertura de comportas nos vertedouros, a vazão forma névoa e arco-íris sobre o cânion.</p>
+              <p><strong>Recomendação:</strong> Visitação realizada com condutor turístico local credenciado.</p>
+            </div>
+            <a class="map-link" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/search/?api=1&query=Ilha+do+Urubu+Paulo+Afonso+BA">Ver Ilha do Urubu no Maps ↗</a>
+          </div>
+        </article>
+
+        <!-- ITEM: PONTOS TURÍSTICOS 3 -->
+        <article class="card itinerary-item" data-category="turismo">
+          <button class="gallery-item" type="button" aria-label="Ampliar foto do Parque Belvedere e monumento O Touro e a Sucuri">
+            <img src="https://blogger.googleusercontent.com/img/a/AVvXsEhHU81rIhsdS7FJ9SDrvKyfRtKzYLIA_DsyU39eyFjXdBvivL5MU47LvPS2hObh_DebKg99e9F0QdTu9efmM26qaQMuy7r7-hlHZv9zjy8gD9QEZRXiJbLerJnEzdy7rVlhChf4ssLufVN8Wau774KrdEYIixG840pJFDMmfUDlRrWKAgWPotqt3Rcl=rw" alt="Paisagem verde e lago no entorno do monumento O Touro e a Sucuri" loading="lazy">
+            <span class="zoom-badge" aria-hidden="true">🔍 Ampliar</span>
+          </button>
+          <div class="card-body">
+            <span class="card-tag tag-turismo">📍 Ponto Turístico &amp; Arte</span>
+            <h3>Monumento "O Touro e a Sucuri"</h3>
+            <p>Escultura em bronze inaugurada em 28 de julho de 1959 no Parque Belvedere, inspirada no poema <em>"A Cachoeira de Paulo Afonso"</em>, de Castro Alves. Simboliza a força indomável do Rio São Francisco (o Touro) canalizada pela engenharia humana (a Sucuri).</p>
+            <div class="location-details">
+              <p><strong>Autoria:</strong> Escultor Deocleciano Martins de Oliveira (1959).</p>
+              <p><strong>Localização:</strong> Parque Balneário Belvedere, com acesso gratuito.</p>
+            </div>
+            <a class="map-link" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/search/?api=1&query=Monumento+O+Touro+e+a+Sucuri+Paulo+Afonso+BA">Ver no Maps ↗</a>
+          </div>
+        </article>
+      </div>
+
+      <!-- BLOCO ESPECIAL: ROTEIROS PRONTOS ESTRUTURADOS -->
+      <div class="itinerary-item plans-block" data-category="prontos">
+        <div class="plans-header">
+          <p class="eyebrow">Planejamento Passo a Passo</p>
+          <h3 class="plans-title">Roteiros Prontos para sua Viagem</h3>
+          <p>Escolha o plano ideal de acordo com os dias disponíveis da sua visita:</p>
+        </div>
+
+        <div class="plans-grid">
+          <!-- ROTEIRO 1 DIA -->
+          <div class="plan-card">
+            <div class="plan-badge">⚡ 1 Dia Completo</div>
+            <h4>O Essencial de Paulo Afonso</h4>
+            <p class="plan-summary">O melhor da cidade concentrado em um único dia inesquecível.</p>
+            <ul class="timeline-list">
+              <li>
+                <strong>08h30 • Manhã:</strong> Visita guiada ao Complexo Chesf e usina subterrânea.
+              </li>
+              <li>
+                <strong>11h00 • Mirantes:</strong> Fotos na Ilha do Urubu, Cachoeira de Paulo Afonso e Usina Angiquinho.
+              </li>
+              <li>
+                <strong>12h30 • Almoço:</strong> Moqueca de surubim no Restaurante Sparttacus ou tilápia na Prainha.
+              </li>
+              <li>
+                <strong>15h00 • Tarde:</strong> Caminhada no Parque Belvedere, Monumento O Touro e a Sucuri e Ponte Metálica.
+              </li>
+              <li>
+                <strong>19h00 • Noite:</strong> Jantar no Calçadão da Av. Getúlio Vargas ou na Av. Apolônio Sales.
+              </li>
+            </ul>
+          </div>
+
+          <!-- ROTEIRO FIM DE SEMANA -->
+          <div class="plan-card plan-featured">
+            <div class="plan-badge">⛵ 2 Dias (Fim de Semana)</div>
+            <h4>Cânions, Aventura &amp; Natureza</h4>
+            <p class="plan-summary">O roteiro campeão para aproveitar as águas do Velho Chico e as trilhas.</p>
+            <ul class="timeline-list">
+              <li>
+                <strong>Dia 1 • Manhã:</strong> Passeio de Catamarã pelos Cânions (saída pelo Rio do Sal ou roteiro Xingó) com banho no rio.
+              </li>
+              <li>
+                <strong>Dia 1 • Tarde:</strong> Pôr do sol no Parque Belvedere com vista para a barragem.
+              </li>
+              <li>
+                <strong>Dia 1 • Noite:</strong> Noite gastronômica no centro com pratos de carne de sol e peixes regionais.
+              </li>
+              <li>
+                <strong>Dia 2 • Manhã:</strong> Trilha na Serra do Umbuzeiro (Povoado Riacho) e visita às pinturas rupestres.
+              </li>
+              <li>
+                <strong>Dia 2 • Tarde:</strong> Tarde relaxante e banho de água doce no Balneário Prainha.
+              </li>
+            </ul>
+          </div>
+
+          <!-- ROTEIRO HISTÓRICO & CANGAÇO -->
+          <div class="plan-card">
+            <div class="plan-badge">🌵 1 a 2 Dias</div>
+            <h4>Raízes do Sertão &amp; Cangaço</h4>
+            <p class="plan-summary">Mergulho profundo na história de Maria Bonita, Chesf e cultura sertaneja.</p>
+            <ul class="timeline-list">
+              <li>
+                <strong>09h00 • Povoado:</strong> Viagem ao Povoado Malhada da Caiçara e Museu Casa de Maria Bonita.
+              </li>
+              <li>
+                <strong>12h00 • Culinária:</strong> Culinária sertaneja tradicional com cuscuz, queijo coalho e carne regional.
+              </li>
+              <li>
+                <strong>14h30 • Patrimônio:</strong> Visita à Igreja de Pedra (São Francisco de Assis, 1949–1950).
+              </li>
+              <li>
+                <strong>16h30 • Cultura:</strong> Visita ao Mercado Público Municipal e espaços culturais da cidade.
+              </li>
+              <li>
+                <strong>18h30 • Encerramento:</strong> Passeio pela Praça das Mangueiras e orla da cidade-ilha.
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================
+         ABA / SEÇÃO: SOBRE PAULO AFONSO
+         ======================================================== -->
+    <section id="sobre" class="section">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">História, Origem e Cultura</p>
+          <h2>Sobre Paulo Afonso: A Capital da Energia</h2>
+          <p class="section-desc">Conheça as raízes centenárias, a bravura de seu povo, a epopeia da Chesf e as peculiaridades que tornam este recanto da Bahia incomparável.</p>
+        </div>
+      </div>
+
+      <!-- Artigo Histórico em Colunas -->
+      <div class="history-grid">
+        <!-- Bloco 1: Origem e Fundação -->
+        <div class="history-card">
+          <div class="history-icon" aria-hidden="true">📜</div>
+          <h3>Origem e o Sertanista Paulo Afonso (1725)</h3>
+          <p>A história documentada da ocupação colonial remonta ao século XVIII. Em <strong>3 de outubro de 1725</strong>, o sertanista e vaqueiro português <strong>Paulo de Viveiros Afonso</strong> (ligado à Casa da Torre de Garcia d'Ávila) recebeu por alvará uma sesmaria às margens do Rio São Francisco.</p>
+          <p>Na região anteriormente conhecida como <em>Sumidouro</em> ou <em>Cachoeira Grande</em> — habitada originalmente por povos indígenas como os <strong>Mariquitas</strong> e os <strong>Pankararus (Pancarus)</strong> —, ele fundou o arraial da <em>Tapera de Paulo Afonso</em>, ponto de pouso de boiadas que batizou para sempre a cachoeira e o futuro município.</p>
+          <div class="history-highlight">
+            <strong>Passagem Imperial (1859):</strong> Em sua viagem pelas províncias do Norte, o Imperador <strong>Dom Pedro II</strong> visitou a Cachoeira de Paulo Afonso em <strong>20 de outubro de 1859</strong>, registrando fascínio em seu diário. O poeta romântico <strong>Castro Alves</strong> imortalizou as quedas no célebre poema <em>"A Cachoeira de Paulo Afonso"</em>.
+          </div>
+        </div>
+
+        <!-- Bloco 2: A Epopeia da CHESF -->
+        <div class="history-card">
+          <div class="history-icon" aria-hidden="true">⚡</div>
+          <h3>A Criação da Chesf e a Emancipação (1945 - 1958)</h3>
+          <p>Durante séculos, Paulo Afonso foi um arraial pertencente ao município de Glória. Esse destino mudou a partir do <strong>Decreto-Lei nº 8.031, de 3 de outubro de 1945</strong> (governo Getúlio Vargas), que autorizou a criação da <strong>Companhia Hidro Elétrica do São Francisco (Chesf)</strong>, formalmente instalada em <strong>15 de março de 1948</strong> (governo Eurico Gaspar Dutra).</p>
+          <p>Sob a liderança de engenheiros como Otávio Marcondes Ferraz e Apolônio Sales, milhares de operários — os chamados "cassacos" — migraram de todo o sertão para desviar parcialmente o Rio São Francisco e escavar em rocha maciça as casas de força subterrâneas do complexo.</p>
+          <div class="history-highlight">
+            <strong>Usina e Emancipação Política:</strong> Com a inauguração oficial da Usina Paulo Afonso I em <strong>15 de janeiro de 1955</strong> (após início operacional em 1954) e o rápido crescimento urbano, o município conquistou sua emancipação política de Glória em <strong>28 de julho de 1958</strong>.
+          </div>
+        </div>
+      </div>
+
+      <!-- Bloco de Particularidades Marcantes -->
+      <div class="curiosities-section">
+        <h3 class="curiosities-title">Particularidades que Você Só Encontra em Paulo Afonso</h3>
+        <div class="curiosities-grid">
+          <div class="curiosity-box">
+            <span class="curiosity-badge">🏝️ Geográfica</span>
+            <h4>Uma Cidade-Ilha Fluvial</h4>
+            <p>O centro administrativo e comercial de Paulo Afonso está situado em uma ilha circundada pelo leito do Rio São Francisco e pelos canais e lagos hidrelétricos da Chesf, com acesso feito por pontes.</p>
+          </div>
+
+          <div class="curiosity-box">
+            <span class="curiosity-badge">🌵 Histórica</span>
+            <h4>Berço de Maria Bonita</h4>
+            <p>Maria Gomes de Oliveira, a lendária "Maria Bonita" (nascida tradicionalmente em 1911), era natural do povoado Malhada da Caiçara, hoje território de Paulo Afonso. Tornou-se a primeira mulher a integrar o bando de Lampião.</p>
+          </div>
+
+          <div class="curiosity-box">
+            <span class="curiosity-badge">🪂 Esportiva</span>
+            <h4>Meca dos Esportes Radicais</h4>
+            <p>Os cerca de 84 metros de altura da Ponte Metálica Dom Pedro II sobre o cânion tornaram a cidade referência no Nordeste para bungee jumping, além de atrair praticantes de rapel, escalada, trilhas e esportes náuticos.</p>
+          </div>
+
+          <div class="curiosity-box">
+            <span class="curiosity-badge">📍 Geopolítica</span>
+            <h4>Confluência de Quatro Estados</h4>
+            <p>Paulo Afonso está situada estrategicamente na região de divisa próxima entre quatro estados do Nordeste: Bahia, Alagoas, Sergipe e Pernambuco, integrando roteiros turísticos do Velho Chico.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Galeria Visual Histórica e Cultural -->
+      <div class="photo-gallery-section">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Memória &amp; Imagens</p>
+            <h3>Galeria Fotográfica de Paulo Afonso</h3>
+            <p class="section-desc">Clique nas imagens para ampliá-las e contemplar detalhes das paisagens, patrimônios e marcos da região.</p>
+          </div>
+        </div>
+
+        <div class="gallery-mosaic">
+          <button class="gallery-item" type="button" aria-label="Ampliar foto do cânion ao pôr do sol">
+            <img src="https://vault-us-east-1.pulsarimagens.com.br/file/thumb/12DIB752.jpg" alt="Paredões rochosos e águas calmas ilustrando o Cânion do São Francisco" loading="lazy">
+            <span class="zoom-badge" aria-hidden="true">🔍 Ampliar</span>
+            <span class="gallery-caption">Paredões do Cânion do São Francisco</span>
+          </button>
+
+          <button class="gallery-item" type="button" aria-label="Ampliar foto da arquitetura de pedra">
+            <img src="https://arquivos.srvsite.com/img/PS-5342/20250217161428.jpg" alt="Construção em blocos de pedra representando a Igreja de São Francisco de Assis (1949-1950)" loading="lazy">
+            <span class="zoom-badge" aria-hidden="true">🔍 Ampliar</span>
+            <span class="gallery-caption">Igreja de Pedra (1949–1950)</span>
+          </button>
+
+          <button class="gallery-item" type="button" aria-label="Ampliar foto da vegetação da Caatinga">
+            <img src="https://thesummerhunter.com/midia/assets/c0eade7b-9586-56b4-9c86-3f25c3fd3ae9" alt="Vegetação típica do bioma Caatinga no sertão baiano" loading="lazy">
+            <span class="zoom-badge" aria-hidden="true">🔍 Ampliar</span>
+            <span class="gallery-caption">Bioma da Caatinga preservado</span>
+          </button>
+
+          <button class="gallery-item" type="button" aria-label="Ampliar foto das águas da barragem">
+            <img src="https://static.wixstatic.com/media/954288_e9f31791c34d4f22939ed62c6de94b5b~mv2.jpg/v1/fill/w_800,h_450,al_c,q_80,enc_auto/954288_e9f31791c34d4f22939ed62c6de94b5b~mv2.jpg" alt="Força hidráulica e águas represadas do Complexo Hidrelétrico da Chesf" loading="lazy">
+            <span class="zoom-badge" aria-hidden="true">🔍 Ampliar</span>
+            <span class="gallery-caption">Complexo Hidrelétrico da Chesf</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Quadro de Fatos e Números Rápidos -->
+      <div class="quick-facts-card">
+        <h3>Paulo Afonso em Resumo</h3>
+        <div class="facts-list">
+          <div class="fact-col">
+            <span class="fact-num">1725</span>
+            <span class="fact-label">Ano da Sesmaria original</span>
+          </div>
+          <div class="fact-col">
+            <span class="fact-num">1958</span>
+            <span class="fact-label">Emancipação de Glória</span>
+          </div>
+          <div class="fact-col">
+            <span class="fact-num">112.870</span>
+            <span class="fact-label">Habitantes (Censo IBGE 2022)</span>
+          </div>
+          <div class="fact-col">
+            <span class="fact-num">~84 m</span>
+            <span class="fact-label">Altura da Cachoeira e da Ponte</span>
+          </div>
+          <div class="fact-col">
+            <span class="fact-num">4 Estados</span>
+            <span class="fact-label">Região próxima (BA, AL, SE, PE)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================
+         SEÇÃO DE REFERÊNCIAS DE PESQUISA
+         ======================================================== -->
+    <section id="referencias" class="section section-alt">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Fontes &amp; Verificação</p>
+          <h2>Referências de Pesquisa</h2>
+          <p class="section-desc">Todos os dados demográficos, marcos históricos, estabelecimentos gastronômicos, hospedagens e recursos de acessibilidade deste guia foram conferidos nas seguintes fontes confiáveis:</p>
+        </div>
+      </div>
+
+      <div class="references-grid">
+        <article class="ref-card">
+          <span class="ref-badge">📊 Dados Oficiais &amp; História Municipal</span>
+          <h3>IBGE Cidades — Paulo Afonso (BA)</h3>
+          <p>Fonte oficial para o contingente populacional do Censo Demográfico 2022 (<strong>112.870 habitantes</strong>), densidade demográfica, formação administrativa, povos indígenas originários e concessão da sesmaria de 1725.</p>
+          <a class="map-link" target="_blank" rel="noopener noreferrer" href="https://cidades.ibge.gov.br/brasil/ba/paulo-afonso">Acessar IBGE Cidades ↗</a>
+        </article>
+
+        <article class="ref-card">
+          <span class="ref-badge">🏛️ Prefeitura Municipal</span>
+          <h3>Portal Oficial de Paulo Afonso</h3>
+          <p>Referência institucional para a história da emancipação política (28 de julho de 1958), roteiros turísticos (Cânions, Ilha do Urubu, Serra do Umbuzeiro, Casa de Maria Bonita), gastronomia e espaços culturais.</p>
+          <a class="map-link" target="_blank" rel="noopener noreferrer" href="https://www.pauloafonso.ba.gov.br">Acessar Portal da Prefeitura ↗</a>
+        </article>
+
+        <article class="ref-card">
+          <span class="ref-badge">⚡ Engenharia &amp; Memória Elétrica</span>
+          <h3>Complexo Hidrelétrico de Paulo Afonso</h3>
+          <p>Dados históricos e técnicos sobre o Decreto-Lei nº 8.031 (1945), instalação da Chesf (1948), inauguração de PA-I (1955), profundidade das usinas subterrâneas e capacidade de geração instalada.</p>
+          <a class="map-link" target="_blank" rel="noopener noreferrer" href="https://pt.wikipedia.org/wiki/Complexo_Hidrel%C3%A9trico_de_Paulo_Afonso">Consultar artigo técnico ↗</a>
+        </article>
+
+        <article class="ref-card">
+          <span class="ref-badge">🌊 Geografia &amp; Ecoturismo</span>
+          <h3>Paulo Afonso &amp; Cânions do São Francisco</h3>
+          <p>Referências geográficas sobre os paredões rochosos, a Cachoeira de Paulo Afonso, o registro imperial de Dom Pedro II (1859), os versos de Castro Alves e a distinção entre os passeios em Paulo Afonso e Xingó.</p>
+          <div class="ref-links-stack">
+            <a class="map-link" target="_blank" rel="noopener noreferrer" href="https://pt.wikipedia.org/wiki/Paulo_Afonso">Paulo Afonso na Wikipédia ↗</a>
+            <a class="map-link" target="_blank" rel="noopener noreferrer" href="https://pt.wikipedia.org/wiki/C%C3%A2nion_de_Xing%C3%B3">Cânion do São Francisco / Xingó ↗</a>
+          </div>
+        </article>
+
+        <article class="ref-card">
+          <span class="ref-badge">🎙️ Áudio &amp; Voz na Web</span>
+          <h3>MDN Web Docs — Web Speech API</h3>
+          <p>Documentação técnica da API padrão de síntese de fala (<em>speechSynthesis</em>) e reconhecimento de voz (<em>SpeechRecognition</em>) usada nos recursos de leitura em voz alta, transcrição e comandos.</p>
+          <a class="map-link" target="_blank" rel="noopener noreferrer" href="https://developer.mozilla.org/pt-BR/docs/Web/API/Web_Speech_API">Consultar MDN Web Docs ↗</a>
+        </article>
+
+        <article class="ref-card">
+          <span class="ref-badge">♿ Diretrizes Digitais</span>
+          <h3>W3C WAI — Padrões WCAG</h3>
+          <p>Diretrizes internacionais de acessibilidade na web adotadas para contraste de cores, navegação por teclado, leitor de tela, ampliação de fonte, legendas, síntese de fala e comandos por voz.</p>
+          <a class="map-link" target="_blank" rel="noopener noreferrer" href="https://www.w3.org/WAI/standards-guidelines/wcag/">Consultar padrões W3C ↗</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- Callout de Convite -->
+    <section class="callout">
+      <h2>Pronto para viver essa experiência no Sertão?</h2>
+      <p>Prepare sua mala e venha vivenciar de perto a energia contagiante, a culinária saborosa e as histórias de Paulo Afonso, Bahia.</p>
+      <div class="callout-actions">
+        <a class="button button-light" href="#atracoes">Rever Atrações</a>
+        <a class="button button-outline-light" href="#roteiros">Escolher meu Roteiro</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Modal de Ampliação de Imagem (Acessível) -->
+  <dialog id="image-dialog" aria-labelledby="dialog-caption">
+    <button class="dialog-close" type="button" aria-label="Fechar visualização da imagem">×</button>
+    <figure class="dialog-figure">
+      <img src="" alt="">
+      <figcaption id="dialog-caption" class="dialog-caption"></figcaption>
+    </figure>
+  </dialog>
+
+  <!-- Barra de Legendas ao Vivo (Acessibilidade: Legendas de Áudio/Voz) -->
+  <div id="live-caption-bar" class="live-caption-bar" role="status" aria-live="polite" hidden>
+    <span class="live-caption-badge">LEGENDAS</span>
+    <span id="live-caption-text" class="live-caption-text"></span>
+    <button id="live-caption-close" class="live-caption-close" type="button" aria-label="Ocultar barra de legendas">×</button>
+  </div>
+
+  <!-- Central Flutuante de Acessibilidade -->
+  <aside class="a11y-widget" aria-label="Ferramentas de acessibilidade">
+    <button id="a11y-toggle-btn" class="a11y-fab" type="button" aria-expanded="false" aria-controls="a11y-panel" aria-label="Abrir recursos de acessibilidade">
+      <span aria-hidden="true">♿</span>
+      <span>Acessibilidade</span>
+    </button>
+
+    <div id="a11y-panel" class="a11y-panel" role="region" aria-label="Painel de recursos de acessibilidade" hidden>
+      <div class="a11y-panel-header">
+        <h2>♿ Acessibilidade</h2>
+        <button id="a11y-close-btn" class="a11y-close-btn" type="button" aria-label="Fechar painel de acessibilidade">×</button>
+      </div>
+
+      <div class="a11y-panel-body">
+        <!-- 1. Ampliação de Fonte -->
+        <div class="a11y-group">
+          <span class="a11y-group-title">Tamanho do Texto (<span id="font-scale-value">100%</span>)</span>
+          <div class="a11y-btn-row">
+            <button id="font-dec-btn" class="a11y-btn" type="button" aria-label="Diminuir tamanho da fonte">A-</button>
+            <button id="font-reset-btn" class="a11y-btn" type="button" aria-label="Restaurar tamanho padrão da fonte">Padrão</button>
+            <button id="font-inc-btn" class="a11y-btn" type="button" aria-label="Aumentar tamanho da fonte">A+</button>
+          </div>
+        </div>
+
+        <!-- 2. Contraste e Legendas -->
+        <div class="a11y-group">
+          <span class="a11y-group-title">Visual &amp; Legendas</span>
+          <div class="a11y-btn-stack">
+            <button id="contrast-btn" class="a11y-btn a11y-toggle" type="button" aria-pressed="false">
+              🌗 Alto Contraste
+            </button>
+            <button id="captions-btn" class="a11y-btn a11y-toggle" type="button" aria-pressed="false">
+              💬 Legendas Visuais (Fotos e Áudio)
+            </button>
+          </div>
+        </div>
+
+        <!-- 3. Leitor de Tela / Leitura em Voz Alta -->
+        <div class="a11y-group">
+          <span class="a11y-group-title">Leitor em Voz Alta (Áudio)</span>
+          <div class="a11y-btn-row">
+            <button id="tts-play-btn" class="a11y-btn" type="button">🔊 Ler Página</button>
+            <button id="tts-pause-btn" class="a11y-btn" type="button" disabled>⏸️ Pausar</button>
+            <button id="tts-stop-btn" class="a11y-btn" type="button" disabled>⏹️ Parar</button>
+          </div>
+          <button id="tts-click-btn" class="a11y-btn a11y-toggle" type="button" aria-pressed="false" style="margin-top: 8px; width: 100%;">
+            👆 Ler bloco ao clicar
+          </button>
+        </div>
+
+        <!-- 4. Transcrição Instantânea de Fala em Texto -->
+        <div class="a11y-group">
+          <span class="a11y-group-title">Transcrição Instantânea (Fala → Texto)</span>
+          <div class="a11y-btn-row">
+            <button id="stt-toggle-btn" class="a11y-btn a11y-toggle" type="button" aria-pressed="false">🎙️ Iniciar Transcrição</button>
+            <button id="stt-copy-btn" class="a11y-btn" type="button">📋 Copiar</button>
+            <button id="stt-clear-btn" class="a11y-btn" type="button">🗑️ Limpar</button>
+          </div>
+          <textarea id="stt-output" class="stt-output" rows="4" aria-label="Texto transcrito da fala" placeholder="A transcrição aparecerá aqui ao falar (ou clique aqui e pressione Win + H no Windows para usar o ditado nativo)."></textarea>
+          <p id="stt-status" class="a11y-hint" aria-live="polite">Requer Google Chrome via http://localhost ou HTTPS com internet.</p>
+        </div>
+
+        <!-- 5. Comandos de Voz -->
+        <div class="a11y-group">
+          <span class="a11y-group-title">Navegação por Comandos de Voz</span>
+          <button id="voice-cmd-btn" class="a11y-btn a11y-toggle" type="button" aria-pressed="false" style="width: 100%;">
+            🗣️ Ativar Comandos de Voz
+          </button>
+          <form id="cmd-manual-form" class="cmd-manual-form">
+            <label class="sr-only" for="cmd-manual-input">Digite ou dite um comando de navegação ou acessibilidade</label>
+            <input id="cmd-manual-input" class="cmd-manual-input" type="text" placeholder="Digite ou dite (Win + H) um comando...">
+            <button class="a11y-btn" type="submit">Executar</button>
+          </form>
+          <div class="cmd-chips" aria-label="Atalhos rápidos de comando">
+            <button class="cmd-chip" type="button" data-cmd="atrações">Atrações</button>
+            <button class="cmd-chip" type="button" data-cmd="roteiros">Roteiros</button>
+            <button class="cmd-chip" type="button" data-cmd="natureza">Natureza</button>
+            <button class="cmd-chip" type="button" data-cmd="comer">Onde Comer</button>
+            <button class="cmd-chip" type="button" data-cmd="aumentar fonte">Aumentar Fonte</button>
+            <button class="cmd-chip" type="button" data-cmd="alto contraste">Alto Contraste</button>
+            <button class="cmd-chip" type="button" data-cmd="ler página">Ler Página</button>
+            <button class="cmd-chip" type="button" data-cmd="topo">Topo</button>
+          </div>
+          <p id="voice-cmd-status" class="a11y-hint" aria-live="polite">
+            Comandos: <em>"atrações"</em>, <em>"roteiros"</em>, <em>"sobre"</em>, <em>"referências"</em>, <em>"natureza"</em>, <em>"engenharia"</em>, <em>"cultura"</em>, <em>"comer"</em>, <em>"descansar"</em>, <em>"aumentar fonte"</em>, <em>"alto contraste"</em>, <em>"legendas"</em>, <em>"ler página"</em>, <em>"parar"</em>, <em>"topo"</em>.
+          </p>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Rodapé do Site -->
+  <footer class="site-footer">
+    <div class="footer-content">
+      <p><strong>Descubra Paulo Afonso</strong> • Projeto de Extensão I • Guia Turístico Cultural</p>
+      <p>Desenvolvido para valorizar as belezas naturais, a história e o turismo sustentável e acessível do Sertão do São Francisco, Bahia.</p>
+      <p class="footer-copy">© 2026 • Consulte sempre horários de visitas monitoradas, guias credenciados e condições climáticas antes do passeio.</p>
+    </div>
+  </footer>
+</body>
+</html>
