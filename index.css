@@ -1700,3 +1700,25 @@ body.high-contrast button:focus-visible {
     transition-duration: 0.01ms !important;
   }
 }
+.speech-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 16px;
+}
+.speech-links a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 16px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 8px
+  text-decoration: none;
+  font-weight: 600;
+  background: rgba(255, 255, 255, 0.05);
+  transition: 0.2s ease;
+}
+.speech-links a:hover {
+  background: rgba(255, 255, 255, 0.12);
+  transform: translateY(-2px);
+}
